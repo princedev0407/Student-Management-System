@@ -1,0 +1,11 @@
+# Maven Build Output (The most important one)
+/target/
+
+# Eclipse IDE Files (Specific to machine)
+.settings/
+.classpath
+.project
+
+# OS Junk
+Thumbs.db
+.DS_Store
